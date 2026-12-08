@@ -7,6 +7,8 @@
 
 I build small, practical tools from real needs — and explore how AI agents can take part in development, research and content creation, with clear boundaries and human judgment in charge.
 
+📺 [抖音 Douyin](https://www.douyin.com/user/MS4wLjABAAAAN1O6z4TvFjm2mpeARgtRVJVOHBXO8WXmN7cqzDNjOLE) · 📕 [小红书 Xiaohongshu](https://xhslink.cn/o/1jggN5pDBE0) · 🧩 [Agensi](https://agensi.io/creators/kaiyue-liu)
+
 ## 🚀 Selected Work
 
 - **[K-PoseWear](https://github.com/Kaigmail/K-PoseWear)** — A local AI image studio for virtual try-on: a reference canvas for character / outfit / pose, your own offline image library, and Volcano Ark image generation. Built on PoseWear (MIT), unofficial.
